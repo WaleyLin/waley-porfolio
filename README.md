@@ -6,7 +6,7 @@ Personal developer portfolio for Waley Lin — a single-file HTML/CSS/JS site de
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**Live:** [waley-portfolio.vercel.app](https://waley-portfolio.vercel.app)
+**Live:** [waley-portfolio.vercel.app](https://waley-porfolio.vercel.app/)
 
 ---
 

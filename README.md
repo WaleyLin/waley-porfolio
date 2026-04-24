@@ -1,4 +1,4 @@
-# 🖥️ waley-portfolio
+# waley-portfolio
 
 Personal developer portfolio for Waley Lin — a single-file HTML/CSS/JS site designed to stand out as a developer showcase. Dark editorial aesthetic with custom cursor, scroll animations, and a clean section-by-section layout.
 
